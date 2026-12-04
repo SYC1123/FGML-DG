@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.env
+.env.*
+
+# Local tools
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Data and training artifacts
+/data/
+/datasets/
+/outdir/
+/outputs/
+/checkpoints/
+/logs/
+*.npz
+*.npy
+*.nii
+*.nii.gz
+*.dcm
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.log
