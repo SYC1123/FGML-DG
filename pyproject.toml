@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fgml-dg-method"
+version = "0.1.0"
+description = "Feynman-guided meta-learning for medical image segmentation under domain shift"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "numpy>=1.24",
+    "torch>=2.4",
+]
+
+[project.scripts]
+fgml-dg-train = "fgml_dg_method.train:main"
+fgml-dg-predict = "fgml_dg_method.predict:main"
+
+[tool.setuptools]
+packages = ["fgml_dg_method"]
